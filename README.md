@@ -1,6 +1,4 @@
 # tuiRPG
-a small terminal based  3 wave rpg, my first coding project
-# tuiRPG
 
 A small terminal-based 3-wave RPG — my first coding project!
 
